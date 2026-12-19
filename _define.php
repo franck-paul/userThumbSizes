@@ -18,9 +18,9 @@ if (isset($this) && is_object($this) && method_exists($this, 'registerModule') &
         'User defined thumbnails',
         'Add user defined thumbnails',
         'Franck Paul',
-        '6.1',
+        '6.2',
         [
-            'date'        => '2026-11-07T17:09:18+0100',
+            'date'        => '2026-12-19T10:48:58+0100',
             'requires'    => [['core', '2.39']],
             'permissions' => 'My',
             'type'        => 'plugin',
