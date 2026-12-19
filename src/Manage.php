@@ -133,7 +133,10 @@ class Manage
             return;
         }
 
-        App::backend()->page()->openModule(My::name());
+        App::backend()->page()->openModule(
+            My::name(),
+            App::backend()->page()->jsConfirmClose('uts_form')
+        );
 
         echo App::backend()->page()->breadcrumb(
             [
